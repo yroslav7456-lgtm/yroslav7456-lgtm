@@ -1,24 +1,18 @@
-<h1 align="center">korgy</h1>
-
 <p align="center">
-  <i>Minecraft developer · building <b>Harmoniya Pokemons</b></i><br/>
-  <sub>where Pokémon, adventures and technical mechanics share one world</sub>
+  <img src="assets/header.svg" alt="korgy — Minecraft developer, building Harmoniya Pokemons" width="100%"/>
 </p>
 
-<br/>
-
-```text
-┌─ TRAINER CARD ────────────────────────────────────────────┐
-│  Name ........ korgy                                      │
-│  Project ..... Harmoniya Pokemons                         │
-│  Class ....... Game mechanics & server tooling            │
-│  Starter ..... Java                                       │
-│  Favourite ... "something doesn't work" (a quest giver)   │
-└───────────────────────────────────────────────────────────┘
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/now_playing-Harmoniya_Pokemons-2ea043?style=for-the-badge&labelColor=0d1117" alt="Now playing: Harmoniya Pokemons"/>
+  <img src="https://img.shields.io/badge/status-catching_bugs-f5e27a?style=for-the-badge&labelColor=0d1117" alt="Status: catching bugs"/>
+</p>
 
 I like taking an idea or a player's wish and turning it into something that actually works in game —
 a cleaner interface, a new server mechanic, a tool that saves the admins an evening.
+
+<p align="center">
+  <img src="assets/card.svg" alt="Trainer card: korgy, Harmoniya Pokemons, mechanics and server tooling" width="100%"/>
+</p>
 
 ### 🎒 Current party
 
@@ -38,6 +32,10 @@ a cleaner interface, a new server mechanic, a tool that saves the admins an even
 - [x] Read player feedback — that's where the next tasks come from
 - [ ] Keep the server growing without losing a single bit of the community's progress
 
-<br/>
+### ⚔️ Daily routine
 
-<p align="center"><sub>⚡ wild bug appeared · korgy used <b>/fix</b> · it's super effective</sub></p>
+<p align="center">
+  <img src="assets/battle.svg" alt="A wild bug appeared. korgy used /fix. It's super effective." width="100%"/>
+</p>
+
+<sub>All drawings here are hand-made SVG: <code>python assets/draw.py .</code> draws them again.</sub>

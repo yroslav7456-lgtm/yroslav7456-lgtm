@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230">
+<rect x="4" y="4" width="992" height="222" rx="20" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<ellipse cx="520" cy="122" rx="110" ry="14" fill="#1c4d33" opacity=".7"/>
+<g transform="translate(520 92)">
+  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-8 0;8 0;-8 0;0 0;0 0" keyTimes="0;.27;.3;.33;.36;.39;1" dur="12s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.5;.56;.97;1" dur="12s" repeatCount="indefinite"/>
+  <ellipse cx="0" cy="0" rx="34" ry="24" fill="#ff7b72"/><line x1="0" y1="-24" x2="0" y2="24" stroke="#0d1117" stroke-width="3"/>
+  <circle cx="-14" cy="-8" r="5" fill="#0d1117"/><circle cx="14" cy="6" r="6" fill="#0d1117"/><circle cx="-12" cy="10" r="4" fill="#0d1117"/>
+  <circle cx="0" cy="-34" r="13" fill="#30363d"/><circle cx="-5" cy="-37" r="3" fill="#fff"/><circle cx="5" cy="-37" r="3" fill="#fff"/>
+  <path d="M -8 -44 q -8 -14 -16 -12 M 8 -44 q 8 -14 16 -12" stroke="#30363d" stroke-width="2.5" fill="none"/>
+  <path d="M -32 -6 l -16 -8 M -34 6 l -18 0 M -30 16 l -14 10 M 32 -6 l 16 -8 M 34 6 l 18 0 M 30 16 l 14 10" stroke="#30363d" stroke-width="3" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur=".3s" repeatCount="indefinite"/></path>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.26;.29;.36;1" dur="12s" repeatCount="indefinite"/>
+    <path d="M -60 -60 L 60 40 M 60 -60 L -60 40" stroke="#f5e27a" stroke-width="6" stroke-linecap="round"/></g>
+</g>
+<ellipse cx="200" cy="124" rx="110" ry="14" fill="#1c4d33" opacity=".7"/>
+<g transform="translate(190 122)"><g>
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 0;150 -10;0 0;0 0" keyTimes="0;.24;.28;.33;1" dur="12s" repeatCount="indefinite"/>
+  <g transform="scale(1.1)">
+  <ellipse cx="4" cy="2" rx="44" ry="6" fill="#000" opacity=".35"/>
+  <rect x="-28" y="-8" width="8" height="10" rx="4" fill="#5b4330"><animateTransform attributeName="transform" type="rotate" values="-25 -24 -8;25 -24 -8;-25 -24 -8" dur=".35s" begin="-0s" repeatCount="indefinite"/></rect><rect x="-12" y="-8" width="8" height="10" rx="4" fill="#5b4330"><animateTransform attributeName="transform" type="rotate" values="-25 -8 -8;25 -8 -8;-25 -8 -8" dur=".35s" begin="-0.15s" repeatCount="indefinite"/></rect><rect x="8" y="-8" width="8" height="10" rx="4" fill="#5b4330"><animateTransform attributeName="transform" type="rotate" values="-25 12 -8;25 12 -8;-25 12 -8" dur=".35s" begin="-0.3s" repeatCount="indefinite"/></rect><rect x="24" y="-8" width="8" height="10" rx="4" fill="#5b4330"><animateTransform attributeName="transform" type="rotate" values="-25 28 -8;25 28 -8;-25 28 -8" dur=".35s" begin="-0.45s" repeatCount="indefinite"/></rect>
+  <polygon points="-43.0,-19.8 -61.2,-23.1 -43.3,-26.9 -59.6,-33.4 -40.9,-33.9 -54.2,-43.0 -36.1,-40.1 -45.5,-51.3 -29.1,-45.3 -34.0,-57.7 -20.6,-48.9 -20.5,-61.7 -11.0,-50.8 -6.0,-63.1 -1.0,-50.8 8.5,-61.7 8.6,-48.9 22.0,-57.7 17.1,-45.3 33.5,-51.3 24.1,-40.1 42.2,-43.0 28.9,-33.9 47.6,-33.4 31.3,-26.9 49.2,-23.1 31.0,-19.8" fill="#6b5137" stroke="#3e2e1f" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="-4" cy="-22" rx="38" ry="20" fill="#8a6a4a"/>
+  <path d="M -30 -34 l 6 -8 M -16 -40 l 5 -9 M 0 -42 l 4 -9 M 14 -40 l 3 -8" stroke="#d8c3a5" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+  <ellipse cx="30" cy="-16" rx="20" ry="15" fill="#f3e2c7"/>
+  <circle cx="22" cy="-31" r="7" fill="#c99a7c"/><circle cx="22" cy="-31" r="3.5" fill="#8a5d47"/>
+  <circle cx="35" cy="-21" r="3.4" fill="#111"/>
+  <circle cx="36" cy="-22.2" r="1" fill="#fff"/>
+  <circle cx="50" cy="-15" r="4.5" fill="#1b1b1b"/>
+  <ellipse cx="38" cy="-10" rx="4" ry="2.2" fill="#e9a3a0" opacity=".6"/>
+</g></g></g>
+<g font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace"><rect x="40" y="26" width="200" height="44" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="58" y="54" font-size="17" fill="#e6edf3" font-weight="700">korgy</text>
+  <text x="222" y="54" text-anchor="end" font-size="15" fill="#7d8590">Lv. 99</text></g>
+<g font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace">
+  <rect x="660" y="26" width="270" height="62" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="680" y="52" font-size="17" fill="#e6edf3" font-weight="700">BUG</text>
+  <text x="910" y="52" text-anchor="end" font-size="15" fill="#7d8590">Lv. 404</text>
+  <text x="680" y="73" font-size="11" fill="#7ee787">HP</text>
+  <rect x="700" y="62" width="200" height="10" rx="5" fill="#21262d"/>
+  <rect x="700" y="62" width="200" height="10" rx="5" fill="#7ee787"><animate attributeName="width" values="200;200;40;0;0;200" keyTimes="0;.27;.4;.5;.97;1" dur="12s" repeatCount="indefinite"/><animate attributeName="fill" values="#7ee787;#7ee787;#f5e27a;#ff7b72;#ff7b72;#7ee787" keyTimes="0;.27;.36;.45;.97;1" dur="12s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="34" y="142" width="932" height="62" rx="12" fill="#161b22" stroke="#2ea043" stroke-width="2"/>
+<g opacity="1"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.248;0.250;1" dur="12s" repeatCount="indefinite"/><text x="70" y="182" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="24" fill="#e6edf3">A wild BUG appeared!</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.248;0.250;0.498;0.500;1" dur="12s" repeatCount="indefinite"/><text x="70" y="182" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="24" fill="#e6edf3">korgy used /fix!</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.498;0.500;0.748;0.750;1" dur="12s" repeatCount="indefinite"/><text x="70" y="182" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="24" fill="#e6edf3">It's super effective!</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.748;0.750;1" dur="12s" repeatCount="indefinite"/><text x="70" y="182" font-family="Consolas, 'SFMono-Regular', Menlo, 'Liberation Mono', monospace" font-size="24" fill="#e6edf3">The wild BUG fainted. +250 EXP</text></g>
+<polygon points="930,186 942,186 936,194" fill="#7ee787"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></polygon>
+</svg>
