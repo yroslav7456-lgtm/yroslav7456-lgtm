@@ -70,7 +70,7 @@ def header():
         d = random.uniform(2, 3.5)
         grass += (f'<path d="M {x:.1f} {H} q 2 -{h / 2:.0f} {random.uniform(-4, 4):.1f} -{h:.0f}" stroke="{c}" stroke-width="2.4" fill="none" stroke-linecap="round">'
                   f'<animateTransform attributeName="transform" type="rotate" values="-4 {x:.0f} {H};4 {x:.0f} {H};-4 {x:.0f} {H}" dur="{d:.1f}s" begin="-{random.uniform(0, 3):.1f}s" repeatCount="indefinite"/></path>')
-    sub = 'Minecraft developer  ·  building Harmoniya Pokemons'
+    sub = 'developer  ·  mods · websites · bots · tools'
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
 <defs>
   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070b18"/><stop offset=".7" stop-color="#132a3a"/><stop offset="1" stop-color="#1d3d36"/></linearGradient>
@@ -106,8 +106,8 @@ def header():
 
 def card():
     W, H = 1000, 300
-    rows = [('NAME', 'korgy'), ('PROJECT', 'Harmoniya Pokemons'), ('CLASS', 'Mechanics &amp; server tooling'),
-            ('STARTER', 'Java'), ('FAVOURITE', '"something doesn\'t work"')]
+    rows = [('NAME', 'korgy'), ('CLASS', 'Developer'), ('HOME', 'harmoniya.net'),
+            ('MOVES', 'Java · Python · Web · Bots'), ('FAVOURITE', '"something doesn\'t work"')]
     text = ''
     for i, (k, v) in enumerate(rows):
         y = 92 + i * 34
@@ -117,7 +117,7 @@ def card():
                  f'<text x="440" y="{y}" font-family="{MONO}" font-size="18" fill="#e6edf3">{v}</text>'
                  f'<line x1="300" y1="{y + 10}" x2="740" y2="{y + 10}" stroke="#30363d" stroke-dasharray="2 4"/></g>')
     bars = ''
-    stats = [('MODS', .86, '#7ee787'), ('TOOLS', .74, '#79c0ff'), ('QUESTS', .68, '#f5e27a'), ('BUG HUNT', .95, '#ff7b72')]
+    stats = [('MODS', .86, '#7ee787'), ('WEB', .78, '#79c0ff'), ('BOTS', .72, '#d2a8ff'), ('BUG HUNT', .95, '#ff7b72')]
     for i, (k, v, c) in enumerate(stats):
         y = 96 + i * 42
         bars += (f'<text x="780" y="{y}" font-family="{MONO}" font-size="13" fill="#7d8590" letter-spacing="1.5">{k}</text>'
